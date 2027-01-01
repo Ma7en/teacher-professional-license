@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ma7en.github.io/teacher-professional-license/sitemap.xml
