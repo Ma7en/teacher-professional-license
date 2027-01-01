@@ -3,43 +3,185 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="منصة تدريبية عصرية للاستعداد لاختبار الرخصة المهنية للمعلمين: التربوي العام كاملًا و٣٩ تخصصًا، محاكاة ودروس وبنك أخطاء.">
+<meta name="theme-color" content="#0a1128">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700;800&display=swap" rel="stylesheet">
 <title>منصة الرخصة المهنية للمعلمين — التربوي العام والتخصصات</title>
 <style>
-:root{--navy:#12264f;--blue:#2563eb;--teal:#0d9488;--amber:#f59e0b;--bg:#f4f7fc;--card:#fff;--text:#17233b;--muted:#5b6b87;--line:#e2e9f5;--ok:#16a34a;--bad:#dc2626}
-*{box-sizing:border-box}body{margin:0;font-family:"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--text)}
-header{background:linear-gradient(135deg,var(--navy),var(--blue));color:#fff;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:5;flex-wrap:wrap}
-header b{font-size:20px}nav button{background:transparent;border:0;color:#dbeafe;font-size:15px;cursor:pointer;padding:8px 10px;border-radius:10px}
-nav button.on{background:#ffffff26;color:#fff;font-weight:700}
-.wrap{max-width:1080px;margin:auto;padding:22px 16px 60px}
-.hero{background:var(--card);border-radius:22px;padding:34px;box-shadow:0 10px 30px #12264f14;text-align:center}
-.hero h1{font-size:32px;margin:6px 0;color:var(--navy)}.hero p{color:var(--muted);font-size:17px;line-height:1.9}
-.pill{display:inline-block;background:#e0ebff;color:var(--navy);border-radius:999px;padding:6px 16px;font-weight:700}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:18px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
-.card h3{margin:4px 0 8px;color:var(--navy)}.card p{color:var(--muted);line-height:1.8}
-.btn{background:var(--blue);color:#fff;border:0;border-radius:12px;padding:12px 22px;font-size:16px;font-weight:700;cursor:pointer;margin:4px}
-.btn.teal{background:var(--teal)}.btn.amber{background:var(--amber);color:#3a2a00}.btn.ghost{background:#eef3fd;color:var(--navy)}
-.spec{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}
-.spec button{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;font-size:16px;cursor:pointer;text-align:right}
-.spec button:hover{border-color:var(--blue)}
-.opt{display:block;width:100%;text-align:right;background:#f8fbff;border:2px solid var(--line);border-radius:14px;padding:14px 16px;margin:10px 0;font-size:17px;cursor:pointer}
-.opt.sel{border-color:var(--blue);background:#e8f0fe}.opt.ok{border-color:var(--ok);background:#e9f9ee}.opt.bad{border-color:var(--bad);background:#fdecec}
-.bar{height:12px;background:#e6edf8;border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--teal),var(--blue))}
-.meta{color:var(--muted);font-size:14px}.explain{background:#fff8e6;border:1px solid #f3dfae;border-radius:14px;padding:14px;line-height:1.9;margin-top:12px}
-table{width:100%;border-collapse:collapse;background:#fff}th,td{padding:12px;border-bottom:1px solid var(--line);text-align:right}
-th{background:#eef3fd;color:var(--navy)}select,input{padding:11px;border:1px solid var(--line);border-radius:10px;font-size:16px;margin:4px}
-.big{font-size:52px;font-weight:800;color:var(--navy);text-align:center}
-.hidden{display:none}footer{color:var(--muted);text-align:center;padding:24px;line-height:1.9;font-size:14px}
-.qnav button{width:38px;height:38px;border-radius:10px;border:1px solid var(--line);background:#fff;margin:3px;cursor:pointer}
-.qnav button.done{background:#dbeafe}.qnav button.cur{border-color:var(--blue);font-weight:800;outline:2px solid var(--blue)}
+:root{--ink:#0a1128;--navy:#12264f;--blue:#2563eb;--indigo:#4f46e5;--violet:#7c3aed;
+--teal:#0d9488;--mint:#14b8a6;--amber:#f59e0b;--bg:#edf1f9;--card:#ffffff;--text:#16213c;
+--muted:#46587a;--line:#dde6f4;--ok:#15803d;--bad:#dc2626;
+--grad:linear-gradient(120deg,#1d4ed8,#4f46e5 55%,#0d9488);
+--shadow:0 18px 45px -18px rgba(18,38,79,.28);--shadow-sm:0 8px 24px -12px rgba(18,38,79,.22)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"IBM Plex Sans Arabic","Segoe UI",Tahoma,Arial,sans-serif;color:var(--text);
+background:
+ radial-gradient(900px 480px at 85% -120px,rgba(79,70,229,.20),transparent 60%),
+ radial-gradient(800px 460px at 0% 0%,rgba(20,184,166,.16),transparent 55%),
+ radial-gradient(700px 500px at 50% 115%,rgba(245,158,11,.10),transparent 60%),
+ var(--bg);
+min-height:100vh}
+::selection{background:#c7d2fe}
+button{font-family:inherit}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid rgba(37,99,235,.45);outline-offset:2px}
+
+/* ---------- header ---------- */
+header{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;gap:14px;
+padding:12px clamp(14px,4vw,36px);color:#fff;flex-wrap:wrap;
+background:linear-gradient(120deg,rgba(10,17,40,.96),rgba(18,38,79,.94) 55%,rgba(29,78,216,.92));
+backdrop-filter:blur(14px);box-shadow:0 10px 30px -14px rgba(10,17,40,.65);border-bottom:1px solid rgba(255,255,255,.14)}
+.brand{display:flex;align-items:center;gap:11px;font-size:20px;font-weight:800;letter-spacing:-.2px}
+.brand .mark{display:grid;place-items:center;width:42px;height:42px;border-radius:14px;font-size:21px;
+background:linear-gradient(135deg,#f59e0b,#f97316);box-shadow:0 8px 20px -8px rgba(245,158,11,.9)}
+.brand small{display:block;font-size:12px;font-weight:600;color:#bcd0f5}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav button{background:transparent;border:0;color:#c9d9f8;font-size:15px;font-weight:600;cursor:pointer;
+padding:9px 14px;border-radius:999px;transition:.18s}
+nav button:hover{color:#fff;background:rgba(255,255,255,.12)}
+nav button.on{background:#fff;color:var(--navy);font-weight:800;box-shadow:0 6px 16px -8px rgba(255,255,255,.8)}
+
+.wrap{max-width:1180px;margin:auto;padding:clamp(18px,3.5vw,36px) clamp(14px,3vw,28px) 70px}
+section{animation:rise .45s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;border-radius:30px;padding:clamp(30px,5vw,58px);
+color:#fff;box-shadow:var(--shadow);
+background:
+ radial-gradient(560px 300px at 12% -40px,rgba(20,184,166,.55),transparent 60%),
+ radial-gradient(620px 340px at 95% 115%,rgba(245,158,11,.38),transparent 60%),
+ linear-gradient(125deg,#0a1128 0%,#16295c 48%,#1d4ed8 100%)}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+background-image:radial-gradient(rgba(255,255,255,.16) 1px,transparent 1.4px);background-size:26px 26px;
+mask-image:linear-gradient(115deg,transparent 55%,#000)}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.25fr .85fr;gap:clamp(24px,4vw,52px);align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);
+color:#eaf1ff;border-radius:999px;padding:7px 16px;font-weight:700;font-size:14px;backdrop-filter:blur(6px)}
+.pill::before{content:"";width:8px;height:8px;border-radius:50%;background:#34d399;box-shadow:0 0 0 4px rgba(52,211,153,.25)}
+.hero h1{font-size:clamp(30px,4.6vw,50px);line-height:1.35;margin:18px 0 12px;font-weight:800;letter-spacing:-.5px}
+.hero h1 .hl{background:linear-gradient(90deg,#fbbf24,#f59e0b 45%,#2dd4bf);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:#d7e3fb;font-size:clamp(16px,2vw,18.5px);line-height:2;margin:0 0 8px;max-width:62ch}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.hero-note{margin-top:16px;color:#a9bfe8;font-size:14px}
+.hero-panel{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.22);border-radius:24px;
+padding:22px;backdrop-filter:blur(12px);box-shadow:0 24px 50px -24px rgba(0,0,0,.55)}
+.hero-panel h3{margin:0 0 16px;font-size:16px;color:#eaf1ff}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.stat{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:16px 14px;text-align:center}
+.stat b{display:block;font-size:30px;font-weight:800;line-height:1.2;color:#fff}
+.stat span{font-size:13.5px;color:#bcd0f5;font-weight:600}
+.stat.amber b{color:#fcd34d}.stat.mint b{color:#5eead4}
+
+/* ---------- buttons ---------- */
+.btn{background:var(--grad);color:#fff;border:0;border-radius:999px;padding:13px 26px;font-size:16px;
+font-weight:800;cursor:pointer;margin:4px;box-shadow:0 12px 26px -12px rgba(37,99,235,.75);
+transition:transform .15s,box-shadow .15s,filter .15s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.07)}
+.btn:active{transform:translateY(0)}
+.btn.teal{background:linear-gradient(120deg,#0f766e,#14b8a6);box-shadow:0 12px 26px -12px rgba(13,148,136,.8)}
+.btn.amber{background:linear-gradient(120deg,#f59e0b,#f97316);color:#fff;box-shadow:0 12px 26px -12px rgba(249,115,22,.85)}
+.btn.ghost{background:#eef3fd;color:var(--navy);box-shadow:none;border:1px solid var(--line)}
+.btn.ghost:hover{background:#e2ebfc}
+.hero .btn.ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.4);box-shadow:none}
+.hero .btn.ghost:hover{background:rgba(255,255,255,.22)}
+
+/* ---------- cards & feature grid ---------- */
+.sec-head{margin:38px 4px 6px;text-align:center}
+.sec-head h2{font-size:clamp(24px,3.4vw,34px);margin:0 0 8px;color:var(--ink);font-weight:800}
+.sec-head p{color:var(--muted);font-size:16.5px;margin:0;line-height:1.9}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:24px;box-shadow:var(--shadow-sm)}
+.card h3{margin:2px 0 10px;color:var(--ink);font-size:20px;font-weight:800}
+.card p{color:var(--muted);line-height:1.95;margin:6px 0}
+.grid .card{transition:transform .18s,box-shadow .18s;position:relative;overflow:hidden}
+.grid .card::before{content:"";position:absolute;inset-inline-start:0;top:0;bottom:0;width:5px;background:var(--grad);opacity:0;transition:.18s}
+.grid .card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.grid .card:hover::before{opacity:1}
+.icon{display:grid;place-items:center;width:54px;height:54px;border-radius:17px;font-size:26px;margin-bottom:14px;
+background:linear-gradient(135deg,#e0e7ff,#ccfbf1);box-shadow:inset 0 0 0 1px rgba(79,70,229,.14)}
+.grid .card:nth-child(2) .icon{background:linear-gradient(135deg,#fef3c7,#ffedd5)}
+.grid .card:nth-child(3) .icon{background:linear-gradient(135deg,#dbeafe,#e0e7ff)}
+.grid .card:nth-child(4) .icon{background:linear-gradient(135deg,#dcfce7,#ccfbf1)}
+.grid .card:nth-child(5) .icon{background:linear-gradient(135deg,#fae8ff,#e0e7ff)}
+.grid .card:nth-child(6) .icon{background:linear-gradient(135deg,#ffe4e6,#fef3c7)}
+
+/* ---------- specialties ---------- */
+.spec-tools{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:18px 0 4px}
+.search{flex:1 1 280px;display:flex;align-items:center;gap:10px;background:#fff;border:1.5px solid var(--line);
+border-radius:999px;padding:4px 18px;box-shadow:var(--shadow-sm);transition:border-color .15s}
+.search:focus-within{border-color:var(--blue)}
+.search input{flex:1;border:0!important;box-shadow:none!important;padding:11px 2px!important;font-size:16px;background:transparent;min-width:0}
+.search input:focus{outline:none}
+.spec-count{color:var(--muted);font-weight:700;font-size:14.5px}
+.spec{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:14px;margin-top:16px}
+.spec button{display:flex;flex-direction:column;gap:7px;align-items:flex-start;background:var(--card);
+border:1.5px solid var(--line);border-radius:20px;padding:18px;font-size:16.5px;font-weight:800;color:var(--ink);
+cursor:pointer;text-align:right;box-shadow:var(--shadow-sm);transition:transform .15s,border-color .15s,box-shadow .15s}
+.spec button:hover{transform:translateY(-4px);border-color:var(--indigo);box-shadow:var(--shadow)}
+.spec button .meta{font-size:13px;font-weight:700;color:var(--teal);background:#e6f7f4;border-radius:999px;padding:3px 11px}
+.spec-empty{display:none;text-align:center;color:var(--muted);padding:34px 10px;font-size:16.5px}
+
+/* ---------- quiz ---------- */
+.opt{display:block;width:100%;text-align:right;background:#f8fbff;border:2px solid var(--line);border-radius:16px;
+padding:15px 18px;margin:11px 0;font-size:17px;cursor:pointer;line-height:1.8;transition:.15s;color:var(--text)}
+.opt:hover{border-color:#a5bcf5;background:#eef4ff;transform:translateX(-3px)}
+.opt.sel{border-color:var(--blue);background:#e3edff;font-weight:700}
+.opt.ok{border-color:var(--ok);background:#e7f8ec}
+.opt.bad{border-color:var(--bad);background:#fdecec}
+.bar{height:12px;background:#e3ebf8;border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--mint),var(--blue),var(--violet));border-radius:99px;transition:width .3s}
+.meta{color:var(--muted);font-size:14px}
+.explain{background:#fff8e6;border:1px solid #f3dfae;border-radius:16px;padding:16px;line-height:1.95;margin-top:12px}
+.qnav button{width:40px;height:40px;border-radius:12px;border:1.5px solid var(--line);background:#fff;margin:3px;cursor:pointer;font-weight:700;transition:.13s}
+.qnav button:hover{border-color:var(--blue)}
+.qnav button.done{background:#dbeafe;border-color:#93b8f8}
+.qnav button.cur{border-color:var(--blue);font-weight:800;outline:2.5px solid var(--blue)}
 .qnav button.flag{background:#fde68a}.qnav button.miss{background:#fdecec}
-ul.tight{line-height:2;margin:6px 0;padding-inline-start:22px}
-details.card{margin-top:14px}summary{cursor:pointer;font-size:18px;font-weight:700;color:var(--navy)}
-.warn{background:#fff8e6;border:1px solid #f3dfae;border-radius:12px;padding:12px;line-height:1.9}
+
+/* ---------- misc ---------- */
+table{width:100%;border-collapse:separate;border-spacing:0;background:#fff;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+th,td{padding:13px 14px;border-bottom:1px solid var(--line);text-align:right;line-height:1.8}
+tr:last-child td{border-bottom:0}
+th{background:linear-gradient(120deg,#16295c,#1d4ed8);color:#fff;font-weight:800}
+select,input{padding:11px 13px;border:1.5px solid var(--line);border-radius:13px;font-size:16px;margin:4px;background:#fff;color:var(--text)}
+label{font-weight:700;color:var(--ink)}
+a{color:var(--blue);font-weight:700}
+.big{font-size:56px;font-weight:800;color:var(--navy);text-align:center}
+.hidden{display:none!important}
+footer{color:var(--muted);text-align:center;padding:28px 18px 36px;line-height:2;font-size:14px;max-width:900px;margin:auto}
+ul.tight{line-height:2.05;margin:6px 0;padding-inline-start:22px}
+details.card{margin-top:14px}
+summary{cursor:pointer;font-size:18px;font-weight:800;color:var(--ink);line-height:1.8}
+.warn{background:#fff8e6;border:1px solid #f3dfae;border-radius:14px;padding:13px 16px;line-height:1.95}
+#v-dates .card{overflow-x:auto}
+
+/* ---------- responsive ---------- */
+@media(max-width:900px){
+ .hero-grid{grid-template-columns:1fr}
+ .grid{grid-template-columns:1fr 1fr}
+ header{justify-content:center;text-align:center}
+ nav{justify-content:center;flex-wrap:nowrap;overflow-x:auto;max-width:100%;padding-bottom:4px;scrollbar-width:none}
+ nav::-webkit-scrollbar{display:none}
+ nav button{white-space:nowrap;padding:8px 12px;font-size:14.5px}
+}
+@media(max-width:600px){
+ .grid{grid-template-columns:1fr}
+ .spec{grid-template-columns:1fr 1fr}
+ .spec button{padding:15px 14px;font-size:15.5px}
+ .hero{border-radius:24px}
+ .hero-cta .btn{flex:1 1 100%;margin:2px 0;text-align:center}
+ .card{padding:20px;border-radius:20px}
+ .stats{gap:10px}.stat b{font-size:25px}
+ .btn{padding:12px 20px}
+}
+@media(max-width:380px){.spec{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-<header><b>🎓 منصة الرخصة المهنية</b><nav id="nav">
+<header><div class="brand"><span class="mark">🎓</span><span>منصة الرخصة المهنية<small>استعداد ذكي للمعلمين</small></span></div><nav id="nav">
 <button data-v="home" class="on">الرئيسية</button><button data-v="general">التربوي العام</button>
 <button data-v="lessons">دروس المعايير</button><button data-v="plan">خطة مذاكرة</button>
 <button data-v="spec">التخصصات</button><button data-v="calc">حاسبة المستوى</button><button data-v="dates">المواعيد والدليل</button>
@@ -47,20 +189,40 @@ details.card{margin-top:14px}summary{cursor:pointer;font-size:18px;font-weight:7
 <div class="wrap">
 
 <section id="v-home">
- <div class="hero"><span class="pill" id="readyPill">التربوي العام كاملًا + تخصصات جاهزة — والبقية تُبنى تباعًا</span>
- <h1>منصة الاستعداد لاختبار الرخصة المهنية للمعلمين</h1>
- <p>محاكاة كاملة للتربوي العام: ٨٨ سؤالًا أصليًا في ١٢٠ دقيقة بأوزان المعايير التسعة المعلنة،
- دروس مختصرة لكل معيار، تشخيصي ومذاكرة فورية بشرح، تحليل حسب المجال والمعيار، وبنك أخطاء محفوظ على جهازك.</p>
- <button class="btn teal" onclick="startQuiz('diag')">اختبار تشخيصي (١٠ أسئلة)</button>
- <button class="btn amber" onclick="startQuiz('sim')">محاكاة كاملة ٨٨ سؤالًا / ١٢٠ دقيقة</button>
- <button class="btn" onclick="show('lessons')">دروس المعايير التسعة</button></div>
+ <div class="hero"><div class="hero-grid">
+  <div>
+   <span class="pill" id="readyPill">التربوي العام كاملًا + كل التخصصات الـ٣٩ جاهزة</span>
+   <h1>استعد لاختبار <span class="hl">الرخصة المهنية</span> بثقة… وتدرّب كأنك في قاعة الاختبار</h1>
+   <p>محاكاة كاملة للتربوي العام: ٨٨ سؤالًا أصليًا في ١٢٠ دقيقة بأوزان المعايير التسعة المعلنة،
+   دروس مختصرة لكل معيار، مذاكرة فورية بشرح، تحليل حسب المجال والمعيار، وبنك أخطاء محفوظ على جهازك —
+   وكل التخصصات الـ٣٩ ببنوكها ودروس مجالاتها.</p>
+   <div class="hero-cta">
+    <button class="btn amber" onclick="startQuiz('sim')">ابدأ المحاكاة الكاملة — ٨٨ سؤالًا / ١٢٠ دقيقة</button>
+    <button class="btn ghost" onclick="startQuiz('diag')">اختبار تشخيصي سريع (١٠ أسئلة)</button>
+    <button class="btn ghost" onclick="show('spec')">تصفّح التخصصات الـ٣٩</button>
+   </div>
+   <p class="hero-note">أسئلة تدريبية أصلية على المعايير المعلنة — ليست أسئلة الاختبار الفعلية ولا مسربة.</p>
+  </div>
+  <div class="hero-panel" aria-label="أرقام المنصة">
+   <h3>المنصة في أرقام</h3>
+   <div class="stats">
+    <div class="stat amber"><b>١٬٢٥٨</b><span>سؤالًا تدريبيًا بشرح</span></div>
+    <div class="stat mint"><b>٣٩</b><span>تخصصًا جاهزًا</span></div>
+    <div class="stat"><b>٨٨ / ١٢٠</b><span>محاكاة كاملة بالدقائق</span></div>
+    <div class="stat"><b>٩</b><span>معايير بأوزانها المعلنة</span></div>
+   </div>
+  </div>
+ </div></div>
+
+ <div class="sec-head"><h2>كل اللي تحتاجه في مكان واحد</h2>
+ <p>من أول تشخيص لمستواك، لحد مراجعة أخطائك قبل الاختبار — خطوات واضحة وتقدّم محسوب.</p></div>
  <div class="grid">
-  <div class="card"><h3>📚 دروس بالمعايير</h3><p>درس مختصر لكل معيار من التسعة: أهم النقاط والأخطاء الشائعة التي يقع فيها المتقدمون.</p></div>
-  <div class="card"><h3>🎯 بنك أصلي ٨٨ سؤالًا</h3><p>أسئلة تدريبية أصلية بصياغة موقفية على المعايير المعلنة وبأوزانها، وشرح لسبب صحة الإجابة. ليست أسئلة الاختبار الفعلية ولا مسربة.</p></div>
-  <div class="card"><h3>⏱️ محاكاة حقيقية</h3><p>٨٨ سؤالًا بمؤقت ١٢٠ دقيقة، لوحة تنقل، تعليم للمراجعة، شاشة مراجعة قبل التسليم، وحفظ تلقائي للاستئناف.</p></div>
-  <div class="card"><h3>📊 تحليل وبنك أخطاء</h3><p>نتيجتك مقارنة بحدود ٥٠/٧٠/٨٠، وتحليل حسب المجال والمعيار، وأخطاؤك محفوظة لإعادتها حتى الإتقان.</p></div>
-  <div class="card"><h3>🗓️ خطط مذاكرة</h3><p>خطة ٧ أو ١٤ أو ٣٠ يومًا تتولد من اختيارك، مرتبة بأوزان المعايير من الأثقل.</p></div>
-  <div class="card"><h3>🧮 حاسبة المستوى</h3><p>مستواك المتوقع من المؤهل والخبرة وأقل درجة في الاختبارين، وفق جدول ضوابط الرخص المهنية.</p></div>
+  <div class="card"><div class="icon">📚</div><h3>دروس بالمعايير</h3><p>درس مختصر لكل معيار من التسعة: أهم النقاط والأخطاء الشائعة التي يقع فيها المتقدمون.</p></div>
+  <div class="card"><div class="icon">🎯</div><h3>بنك أصلي ٨٨ سؤالًا</h3><p>أسئلة تدريبية أصلية بصياغة موقفية على المعايير المعلنة وبأوزانها، وشرح لسبب صحة الإجابة.</p></div>
+  <div class="card"><div class="icon">⏱️</div><h3>محاكاة حقيقية</h3><p>٨٨ سؤالًا بمؤقت ١٢٠ دقيقة، لوحة تنقل، تعليم للمراجعة، شاشة مراجعة قبل التسليم، وحفظ تلقائي للاستئناف.</p></div>
+  <div class="card"><div class="icon">📊</div><h3>تحليل وبنك أخطاء</h3><p>نتيجتك مقارنة بحدود ٥٠/٧٠/٨٠، وتحليل حسب المجال والمعيار، وأخطاؤك محفوظة لإعادتها حتى الإتقان.</p></div>
+  <div class="card"><div class="icon">🗓️</div><h3>خطط مذاكرة</h3><p>خطة ٧ أو ١٤ أو ٣٠ يومًا تتولد من اختيارك، مرتبة بأوزان المعايير من الأثقل.</p></div>
+  <div class="card"><div class="icon">🧮</div><h3>حاسبة المستوى</h3><p>مستواك المتوقع من المؤهل والخبرة وأقل درجة في الاختبارين، وفق جدول ضوابط الرخص المهنية.</p></div>
  </div>
 </section>
 
@@ -92,7 +254,12 @@ details.card{margin-top:14px}summary{cursor:pointer;font-size:18px;font-weight:7
 <section id="v-spec" class="hidden">
  <div class="card"><h3>الاختبارات التخصصية</h3>
  <p>كل التخصصات الـ٣٩ جاهزة: لكل تخصص مجالاته ودروس لكل مجال وبنك ٣٠ سؤالًا أصليًا بمذاكرة فورية وتدريب موسّع بمؤقت وبنك أخطاء، ويُوسَّع البنك تباعًا نحو حجم المحاكاة الكاملة.</p></div>
- <div class="spec" id="specList" style="margin-top:14px"></div>
+ <div class="spec-tools">
+  <label class="search"><span aria-hidden="true">🔎</span><input id="specSearch" type="search" placeholder="ابحث عن تخصصك… مثال: رياضيات، حاسب، عربي" oninput="filterSpecs(this.value)" aria-label="بحث في التخصصات"></label>
+  <span class="spec-count" id="specCount"></span>
+ </div>
+ <div class="spec" id="specList"></div>
+ <p class="spec-empty" id="specEmpty">لا تخصص يطابق بحثك — جرّب كلمة أقصر أو امسح البحث لعرض الكل.</p>
  <div class="card hidden" id="specDetail" style="margin-top:16px"></div>
 </section>
 
@@ -153,8 +320,14 @@ document.getElementById("lessonsBox").innerHTML=LESSONS.map((l,i)=>`<details cla
  <button class="btn ghost" onclick="startQuiz('study',${i+1})">تدرّب على أسئلة هذا المعيار</button></details>`).join("");
 const _ready=SPECS.filter(x=>x.slug).length;document.getElementById("readyPill").textContent=_ready>=SPECS.length?"التربوي العام كاملًا + كل التخصصات الـ"+SPECS.length+" جاهزة":"التربوي العام كاملًا + "+_ready+" تخصصًا جاهزًا — والبقية تُبنى تباعًا";
 document.getElementById("specList").innerHTML=SPECS.map(s=>s.slug
- ?`<button onclick="specDetail('${s.slug}')">${s.name} <span class="meta">✅ جاهز — ٣٠ سؤالًا</span></button>`
- :`<button onclick="specDetail(null,'${s.name}')">${s.name} <span class="meta">قيد البناء</span></button>`).join("");
+ ?`<button data-name="${s.name}" onclick="specDetail('${s.slug}')">${s.name} <span class="meta">جاهز — ٣٠ سؤالًا</span></button>`
+ :`<button data-name="${s.name}" onclick="specDetail(null,'${s.name}')">${s.name} <span class="meta">قيد البناء</span></button>`).join("");
+function filterSpecs(q){q=(q||"").trim();let shown=0;
+ document.querySelectorAll("#specList button").forEach(b=>{const hit=!q||b.dataset.name.includes(q);
+  b.style.display=hit?"":"none";if(hit)shown++});
+ const c=document.getElementById("specCount");if(c)c.textContent=q?("يظهر "+shown+" من "+SPECS.length+" تخصصًا"):(SPECS.length+" تخصصًا جاهزًا");
+ const e=document.getElementById("specEmpty");if(e)e.style.display=shown?"none":"block"}
+filterSpecs("");
 let curSpec=null;
 async function specDetail(slug,name){const el=document.getElementById("specDetail");el.classList.remove("hidden");
  if(!slug){curSpec=null;
