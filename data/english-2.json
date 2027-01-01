@@ -1,0 +1,481 @@
+{
+  "slug": "english-2",
+  "name": "اللغة الإنجليزية ٢",
+  "lang": "en",
+  "source": {
+    "title": "Test Taker Handbook: Professional Licensing Test for English Language (2) Teachers (ETEC, 1441H/2020)",
+    "url": "https://media.etec.gov.sa/media/2pjphnjl/دليل-اللغة-الانجليزية-٢.pdf",
+    "weightsOfficial": true,
+    "note": "Official ETEC handbook for intermediate and secondary school English teachers: Language Pedagogy 45%, Instructional Design 19%, Theoretical Knowledge and Application 15%, Linguistic Knowledge 21% (11 standards)."
+  },
+  "domains": [
+    {
+      "name": "Language Pedagogy",
+      "weight": 45,
+      "lesson": {
+        "points": [
+          "Teach each skill with pre-, while- and post-stages: set a purpose, support processing, then require a meaningful response.",
+          "Listening and reading combine top-down prediction with bottom-up decoding; train both rather than only testing comprehension.",
+          "Speaking and writing develop through meaningful tasks, planning time, feedback and opportunities to repeat or redraft.",
+          "Teach vocabulary in chunks and collocations, with retrieval practice spaced over time, not as isolated word lists.",
+          "Grammar is best noticed in context, practised in controlled form, then used communicatively for a real purpose.",
+          "Assessment for learning (exit tickets, observation, targeted feedback) should change the next teaching step."
+        ],
+        "mistakes": [
+          "Playing a recording or assigning a text with no purpose, prediction or strategy training.",
+          "Correcting every error during a fluency activity, which silences learners; delay and select feedback instead.",
+          "Teaching grammar rules and word lists without any communicative use."
+        ]
+      }
+    },
+    {
+      "name": "Instructional Design",
+      "weight": 19,
+      "lesson": {
+        "points": [
+          "Write observable objectives (what learners will do, under what conditions, to what standard) and align activities and assessment with them.",
+          "Backward design starts from the intended outcome and evidence of learning, then plans the learning experiences.",
+          "Sequence from supported to independent performance, recycling language across lessons.",
+          "Select or adapt resources for level, relevance, cultural appropriateness and the objective they serve.",
+          "Plan for learner differences in proficiency, interests and pace through tiered tasks and choice.",
+          "Check that instructions, timing and grouping make the task feasible in a real classroom."
+        ],
+        "mistakes": [
+          "Objectives written as teacher actions ('explain the rule') that cannot be assessed in learners.",
+          "Choosing an attractive text or app first and inventing an objective to fit it.",
+          "One undifferentiated task for a mixed-ability class with no support or extension."
+        ]
+      }
+    },
+    {
+      "name": "Theoretical Knowledge and Application",
+      "weight": 15,
+      "lesson": {
+        "points": [
+          "Krashen's input hypothesis: acquisition is driven by comprehensible input slightly beyond the current level (i+1).",
+          "Vygotsky's zone of proximal development justifies scaffolding and peer collaboration just beyond independent ability.",
+          "Interlanguage (Selinker) is the learner's evolving system; some errors fossilize without feedback and noticing.",
+          "Methods reflect theories: audiolingual drills come from behaviourism, task-based learning from communicative and interactionist views.",
+          "Interaction and pushed output help learners notice gaps between what they can say and what they mean.",
+          "Affective factors such as anxiety and motivation affect willingness to communicate and risk-taking."
+        ],
+        "mistakes": [
+          "Treating all learner errors as carelessness rather than evidence of a developing interlanguage system.",
+          "Equating more teacher talk with more learning, leaving little comprehensible input or learner output.",
+          "Applying one method rigidly regardless of learners, goals and context."
+        ]
+      }
+    },
+    {
+      "name": "Linguistic Knowledge",
+      "weight": 21,
+      "lesson": {
+        "points": [
+          "Phonology: minimal pairs, word stress, sentence stress and intonation affect intelligibility more than accent perfection.",
+          "Morphology distinguishes inflectional affixes (plural -s, past -ed) from derivational ones that create new words (un-, -ness).",
+          "Syntax: word order, clause structure and ambiguity (e.g. 'old men and women') shape meaning.",
+          "Semantics covers sense relations such as synonymy, antonymy and hyponymy (rose is a hyponym of flower).",
+          "Pragmatics is meaning in context: implicature, speech acts and register determine what an utterance does.",
+          "Advanced grammar includes inversion after negative adverbials and conditionals such as 'Had I known...'. "
+        ],
+        "mistakes": [
+          "Confusing derivational affixes, which change word class or meaning, with inflectional ones, which mark grammar.",
+          "Judging pronunciation by native-like accent instead of intelligibility.",
+          "Interpreting utterances only literally and ignoring context, implicature and register."
+        ]
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "english-2-01",
+      "domain": "Language Pedagogy",
+      "q": "Before a listening text about a school trip, a teacher shows the title and asks learners to predict three things they may hear. This mainly activates:",
+      "options": [
+        "bottom-up decoding of individual sounds",
+        "memorisation of the transcript",
+        "top-down processing using prior knowledge",
+        "translation of every word"
+      ],
+      "answer": 2,
+      "explain": "Prediction from context and prior knowledge is top-down processing, which supports later decoding."
+    },
+    {
+      "id": "english-2-02",
+      "domain": "Language Pedagogy",
+      "q": "Learners must find the departure time in a long timetable as fast as possible. The reading sub-skill required is:",
+      "options": [
+        "scanning for specific information",
+        "skimming for the general idea",
+        "intensive reading of every line",
+        "reading aloud with correct stress"
+      ],
+      "answer": 0,
+      "explain": "Scanning means searching a text quickly for a specific detail such as a time or name."
+    },
+    {
+      "id": "english-2-03",
+      "domain": "Language Pedagogy",
+      "q": "In a process-writing lesson, the most useful sequence after the first draft is:",
+      "options": [
+        "copying the draft neatly with no changes",
+        "memorising a model essay word for word",
+        "marking only spelling errors and returning it",
+        "feedback, revision of content and organisation, then editing for accuracy"
+      ],
+      "answer": 3,
+      "explain": "Process writing improves a text through feedback and redrafting, addressing meaning before surface accuracy."
+    },
+    {
+      "id": "english-2-04",
+      "domain": "Language Pedagogy",
+      "q": "Which speaking activity best creates a genuine need to communicate?",
+      "options": [
+        "Repeating a dialogue in chorus after the teacher",
+        "An information-gap task where each learner holds different parts of a schedule",
+        "Reading a word list aloud in turn",
+        "Copying sentences from the board"
+      ],
+      "answer": 1,
+      "explain": "An information gap forces learners to exchange information they do not already share."
+    },
+    {
+      "id": "english-2-05",
+      "domain": "Language Pedagogy",
+      "q": "To teach the word 'decision', the most effective presentation is:",
+      "options": [
+        "as an isolated translation to memorise",
+        "in the collocation 'make a decision', with an example and retrieval practice",
+        "spelled letter by letter only",
+        "in a list of twenty unrelated nouns"
+      ],
+      "answer": 1,
+      "explain": "Vocabulary is learned and retrieved best in chunks and collocations such as 'make a decision'."
+    },
+    {
+      "id": "english-2-06",
+      "domain": "Language Pedagogy",
+      "q": "Learners examine several sentences with 'used to', underline the pattern and state the rule themselves. This is:",
+      "options": [
+        "deductive presentation of the rule first",
+        "grammar-translation of isolated sentences",
+        "rote drilling with no context",
+        "inductive grammar teaching through noticing"
+      ],
+      "answer": 3,
+      "explain": "Inductive teaching lets learners notice examples and infer the rule."
+    },
+    {
+      "id": "english-2-07",
+      "domain": "Language Pedagogy",
+      "q": "An exit ticket asking learners to write two sentences using the target structure is mainly used for:",
+      "options": [
+        "formative assessment to plan the next lesson",
+        "final grading of the whole course",
+        "ranking learners against each other",
+        "replacing all other assessment"
+      ],
+      "answer": 0,
+      "explain": "Exit tickets give quick formative evidence that informs subsequent teaching."
+    },
+    {
+      "id": "english-2-08",
+      "domain": "Language Pedagogy",
+      "q": "For a mixed-ability reading lesson with one objective, the best differentiation is:",
+      "options": [
+        "a completely different objective for weaker learners",
+        "excusing weaker learners from reading",
+        "the same text with tiered questions and optional support frames",
+        "giving stronger learners only more of the same questions"
+      ],
+      "answer": 2,
+      "explain": "Tiered tasks keep a shared objective while varying support and challenge."
+    },
+    {
+      "id": "english-2-09",
+      "domain": "Language Pedagogy",
+      "q": "In communicative language teaching, a task is successful primarily when learners:",
+      "options": [
+        "produce every sentence without any error",
+        "repeat the teacher's model exactly",
+        "finish the grammar worksheet fastest",
+        "achieve a communicative outcome, such as agreeing on a plan"
+      ],
+      "answer": 3,
+      "explain": "CLT tasks are judged by achieving a real communicative outcome, with accuracy developed alongside fluency."
+    },
+    {
+      "id": "english-2-10",
+      "domain": "Language Pedagogy",
+      "q": "A learner says 'PHOtograph' with stress on the first syllable but 'phoTOgraphy' incorrectly as 'PHOtography'. The teacher should prioritise:",
+      "options": [
+        "a native-like accent in every sound",
+        "word stress, because it strongly affects intelligibility",
+        "spelling the words repeatedly",
+        "avoiding long words altogether"
+      ],
+      "answer": 1,
+      "explain": "Word stress patterns shift across word families and are key to being understood."
+    },
+    {
+      "id": "english-2-11",
+      "domain": "Language Pedagogy",
+      "q": "'The streets were empty and the shops were shuttered, although it was only noon.' A question asking why this is surprising tests:",
+      "options": [
+        "literal recall of a stated fact",
+        "knowledge of the author's biography",
+        "inference from textual clues",
+        "scanning for a number"
+      ],
+      "answer": 2,
+      "explain": "The answer is not stated; learners must infer it from clues in the text."
+    },
+    {
+      "id": "english-2-12",
+      "domain": "Language Pedagogy",
+      "q": "Choose the correctly punctuated and structured sentence:",
+      "options": [
+        "Although it rained heavily, the match continued.",
+        "Although it rained heavily, but the match continued.",
+        "Although it rained heavily the match, continued.",
+        "Although, it rained heavily the match continued."
+      ],
+      "answer": 0,
+      "explain": "A subordinate 'although' clause needs a main clause without an extra 'but'."
+    },
+    {
+      "id": "english-2-13",
+      "domain": "Language Pedagogy",
+      "q": "Teaching 'happy, unhappy, happiness, happily' together mainly develops learners' awareness of:",
+      "options": [
+        "word families and derivational affixes",
+        "irregular past-tense forms",
+        "homophones with identical spelling",
+        "sentence intonation patterns"
+      ],
+      "answer": 0,
+      "explain": "Related forms built with prefixes and suffixes form a word family."
+    },
+    {
+      "id": "english-2-14",
+      "domain": "Language Pedagogy",
+      "q": "During a fluency discussion, a learner makes several article errors but communicates clearly. The best teacher response is to:",
+      "options": [
+        "stop the learner after every error",
+        "end the discussion immediately",
+        "note the errors and address them after the activity",
+        "ask the learner to write the sentences instead"
+      ],
+      "answer": 2,
+      "explain": "Delayed, selective feedback protects fluency while still addressing recurring errors."
+    },
+    {
+      "id": "english-2-15",
+      "domain": "Instructional Design",
+      "q": "Which is the best-written lesson objective?",
+      "options": [
+        "The teacher will explain linking words.",
+        "Learners will write a paragraph giving two reasons for their opinion, using linking words.",
+        "Learners will understand opinions.",
+        "The lesson will cover paragraph writing."
+      ],
+      "answer": 1,
+      "explain": "A good objective states observable learner performance, content and conditions."
+    },
+    {
+      "id": "english-2-16",
+      "domain": "Instructional Design",
+      "q": "Backward design means the teacher first decides:",
+      "options": [
+        "which textbook page to start from",
+        "the warm-up game for the lesson",
+        "the homework before the objective",
+        "the intended outcomes and acceptable evidence of learning"
+      ],
+      "answer": 3,
+      "explain": "Backward design starts from outcomes and assessment evidence, then plans activities."
+    },
+    {
+      "id": "english-2-17",
+      "domain": "Instructional Design",
+      "q": "A teacher adapts an authentic news article for intermediate learners by shortening it and glossing five key words. The main purpose is to:",
+      "options": [
+        "remove every unfamiliar word",
+        "turn it into a grammar drill",
+        "make genuine material accessible while keeping its authenticity",
+        "avoid using real-world texts"
+      ],
+      "answer": 2,
+      "explain": "Adaptation keeps authentic input but adjusts length and support to the learners' level."
+    },
+    {
+      "id": "english-2-18",
+      "domain": "Instructional Design",
+      "q": "Which sequence best scaffolds a debate lesson?",
+      "options": [
+        "Independent debate first, then model phrases",
+        "A test, then no practice",
+        "Silent reading only, then a debate",
+        "Model phrases, guided practice in pairs, then an independent debate"
+      ],
+      "answer": 3,
+      "explain": "Scaffolding moves from supported practice toward independent performance."
+    },
+    {
+      "id": "english-2-19",
+      "domain": "Instructional Design",
+      "q": "Before a new unit, a teacher surveys learners' interests and checks their current writing. This is:",
+      "options": [
+        "summative assessment of the unit",
+        "needs analysis to inform planning",
+        "discipline management",
+        "curriculum evaluation by inspectors"
+      ],
+      "answer": 1,
+      "explain": "Needs analysis gathers information about learners to plan relevant, level-appropriate teaching."
+    },
+    {
+      "id": "english-2-20",
+      "domain": "Instructional Design",
+      "q": "The most important criterion for selecting a listening resource is that it:",
+      "options": [
+        "matches the objective and the learners' level",
+        "is the longest recording available",
+        "contains the most new vocabulary",
+        "was produced most recently"
+      ],
+      "answer": 0,
+      "explain": "Resources must serve the objective at a level learners can process."
+    },
+    {
+      "id": "english-2-21",
+      "domain": "Theoretical Knowledge and Application",
+      "q": "Krashen's 'i+1' refers to input that is:",
+      "options": [
+        "exactly at the learner's current level",
+        "far beyond anything the learner understands",
+        "produced only by the learner",
+        "comprehensible but slightly beyond the learner's current level"
+      ],
+      "answer": 3,
+      "explain": "Acquisition is promoted by comprehensible input a step beyond current competence."
+    },
+    {
+      "id": "english-2-22",
+      "domain": "Theoretical Knowledge and Application",
+      "q": "Pairing a learner with a slightly more capable peer to complete a task they cannot yet do alone applies:",
+      "options": [
+        "Vygotsky's zone of proximal development",
+        "behaviourist conditioning",
+        "the critical period hypothesis",
+        "fossilisation"
+      ],
+      "answer": 0,
+      "explain": "The ZPD is what a learner can do with guidance from a more capable other."
+    },
+    {
+      "id": "english-2-23",
+      "domain": "Theoretical Knowledge and Application",
+      "q": "A learner who has used 'I am agree' for years despite instruction illustrates:",
+      "options": [
+        "successful acquisition of the structure",
+        "a slip caused only by tiredness",
+        "fossilisation in the interlanguage system",
+        "negative transfer from the target language"
+      ],
+      "answer": 2,
+      "explain": "Fossilisation is the stabilisation of a non-target form in the interlanguage."
+    },
+    {
+      "id": "english-2-24",
+      "domain": "Theoretical Knowledge and Application",
+      "q": "Repetitive pattern drills with immediate correction are most characteristic of:",
+      "options": [
+        "task-based language teaching",
+        "the audiolingual method, rooted in behaviourism",
+        "the silent way",
+        "community language learning"
+      ],
+      "answer": 1,
+      "explain": "Audiolingualism treats language learning as habit formation through drills and reinforcement."
+    },
+    {
+      "id": "english-2-25",
+      "domain": "Linguistic Knowledge",
+      "q": "'Ship' and 'sheep' form a minimal pair because they differ in:",
+      "options": [
+        "their spelling only",
+        "one vowel sound, which changes the meaning",
+        "the number of syllables",
+        "word stress position"
+      ],
+      "answer": 1,
+      "explain": "A minimal pair differs by a single phoneme that distinguishes meaning."
+    },
+    {
+      "id": "english-2-26",
+      "domain": "Linguistic Knowledge",
+      "q": "Which affix is derivational rather than inflectional?",
+      "options": [
+        "-s in 'books'",
+        "-ed in 'walked'",
+        "un- in 'unhappy'",
+        "-er in 'taller' (comparative)"
+      ],
+      "answer": 2,
+      "explain": "Un- creates a new word with opposite meaning; the others mark grammatical categories."
+    },
+    {
+      "id": "english-2-27",
+      "domain": "Linguistic Knowledge",
+      "q": "'Old men and women' is structurally ambiguous because 'old' may modify:",
+      "options": [
+        "only 'men', or both 'men and women'",
+        "neither noun",
+        "the verb of the sentence",
+        "only 'women' in all readings"
+      ],
+      "answer": 0,
+      "explain": "The scope of the adjective creates two possible structures and meanings."
+    },
+    {
+      "id": "english-2-28",
+      "domain": "Linguistic Knowledge",
+      "q": "'Rose' is a hyponym of 'flower' because:",
+      "options": [
+        "the two words mean exactly the same",
+        "they are opposite in meaning",
+        "they sound alike",
+        "every rose is a flower, but not every flower is a rose"
+      ],
+      "answer": 3,
+      "explain": "Hyponymy is a class-inclusion relation between a specific and a general term."
+    },
+    {
+      "id": "english-2-29",
+      "domain": "Linguistic Knowledge",
+      "q": "Saying 'It's cold in here' to get someone to close the window is an example of:",
+      "options": [
+        "pragmatic implicature / an indirect speech act",
+        "a literal weather report only",
+        "a grammatical error",
+        "a minimal pair"
+      ],
+      "answer": 0,
+      "explain": "Context makes the utterance function as an indirect request."
+    },
+    {
+      "id": "english-2-30",
+      "domain": "Linguistic Knowledge",
+      "q": "Choose the correct sentence:",
+      "options": [
+        "Had I knew about the delay, I would have left earlier.",
+        "Had I known about the delay, I would have left earlier.",
+        "Had I known about the delay, I will have left earlier.",
+        "Had I know about the delay, I would left earlier."
+      ],
+      "answer": 1,
+      "explain": "Inverted third conditional uses 'Had + past participle' with 'would have + past participle'."
+    }
+  ]
+}

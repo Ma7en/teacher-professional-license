@@ -1,0 +1,461 @@
+{
+  "domains": [
+    {
+      "lesson": {
+        "mistakes": [
+          "Writing outcomes with unmeasurable verbs, so success cannot be observed or assessed.",
+          "Pre-teaching every unknown word in a text instead of only the key words that block understanding.",
+          "Choosing texts or tasks far above the learners' level, which produces frustration rather than learning."
+        ],
+        "points": [
+          "Write learning outcomes with observable, measurable verbs (match, name, order, complete) and state the condition and criterion where helpful; avoid vague verbs such as understand or appreciate.",
+          "Design short, varied activities for young learners: movement, games, songs, pair work and hands-on tasks hold attention better than long explanations.",
+          "Select resources at the learners' level: graded texts with clear illustrations, familiar contexts, and language slightly above current level (comprehensible input).",
+          "Plan for learners' culture, abilities, needs and interests: familiar topics, differentiated support, and choices that motivate young learners.",
+          "Scaffold planned tasks with models, word banks, sentence frames and examples so learners can succeed before working independently.",
+          "Align outcome, activity and assessment: the activity must practise exactly what the outcome states and what will later be assessed."
+        ]
+      },
+      "name": "Pre-instruction",
+      "weight": 40
+    },
+    {
+      "lesson": {
+        "mistakes": [
+          "Interrupting a learner mid-sentence to correct every error during a fluency activity.",
+          "Teaching grammar rules abstractly with no examples, context or practice.",
+          "Asking detail questions on a first listening before learners have grasped the general idea."
+        ],
+        "points": [
+          "Choose methods that fit young learners: Total Physical Response (TPR) for action language, communicative and task-based activities for meaningful use.",
+          "Teach listening and reading in stages: prediction and gist first, then detail, then a short productive response.",
+          "Build speaking through information-gap and pair activities so every learner talks, not only volunteers in whole-class questioning.",
+          "Present grammar and vocabulary in context, let learners notice the pattern in examples, then practise it in controlled and freer use.",
+          "Use phonics systematically: link sounds to letters, sort words by initial or final sounds, and blend sounds to read new words.",
+          "Correct errors selectively: during fluency work, note errors and give delayed feedback instead of interrupting communication."
+        ]
+      },
+      "name": "Instruction",
+      "weight": 48
+    },
+    {
+      "lesson": {
+        "mistakes": [
+          "Testing content or formats that were never taught, which makes results unfair and uninformative.",
+          "Returning only a mark with no comment, so learners do not know how to improve.",
+          "Using one long written test to judge all four language skills."
+        ],
+        "points": [
+          "Use formative assessment (exit tickets, quick checks, observation) to decide what to reteach in the next lesson.",
+          "Keep assessment valid: a speaking outcome must be assessed by speaking, a listening outcome by listening, not only by written grammar items.",
+          "Use simple analytic rubrics with separate criteria (for example pronunciation, fluency and vocabulary) so learners see where to improve.",
+          "Give specific, actionable feedback: name one strength and one clear next step the learner can act on.",
+          "Match assessment difficulty and format to what was taught and to young learners' age and attention span."
+        ]
+      },
+      "name": "Post-instruction",
+      "weight": 12
+    }
+  ],
+  "lang": "en",
+  "name": "اللغة الإنجليزية ١",
+  "questions": [
+    {
+      "answer": 2,
+      "domain": "Pre-instruction",
+      "explain": "Matching words to pictures is observable and countable, while understand, appreciate and know cannot be directly observed or measured.",
+      "id": "english-1-01",
+      "options": [
+        "Pupils will understand animal words.",
+        "Pupils will appreciate English songs.",
+        "By the end of the lesson, pupils will be able to match six animal words to their pictures.",
+        "Pupils will know more vocabulary."
+      ],
+      "q": "Which learning outcome for young learners is stated in observable, measurable terms?"
+    },
+    {
+      "answer": 0,
+      "domain": "Pre-instruction",
+      "explain": "Young learners learn action language best through movement and play, as in Total Physical Response, rather than long explanation or copying.",
+      "id": "english-1-02",
+      "options": [
+        "A movement game in which pupils act out each verb they hear",
+        "Listening to the teacher explain each verb for twenty minutes",
+        "Reading a long story containing the verbs silently",
+        "Copying the verbs ten times in notebooks"
+      ],
+      "q": "A teacher is planning to teach action verbs (jump, run, clap) to seven-year-olds. Which planned activity best fits this age group?"
+    },
+    {
+      "answer": 1,
+      "domain": "Pre-instruction",
+      "explain": "Graded texts with repetition and picture support provide comprehensible input at the learners' level.",
+      "id": "english-1-03",
+      "options": [
+        "A newspaper article about economics",
+        "A graded story with short sentences, repeated patterns and clear pictures",
+        "A grammar reference book for adults",
+        "An unabridged novel with no illustrations"
+      ],
+      "q": "Which reading resource is most suitable for beginner young learners?"
+    },
+    {
+      "answer": 3,
+      "domain": "Pre-instruction",
+      "explain": "Knowing learners' interests and familiar contexts helps the teacher design motivating, meaningful learning experiences.",
+      "id": "english-1-04",
+      "options": [
+        "To test their grammar accuracy",
+        "To replace the coursebook completely",
+        "To rank pupils by ability",
+        "To plan learning experiences around learners' interests and familiar contexts"
+      ],
+      "q": "Before planning a unit, a teacher asks pupils about their favourite animals, games and foods. What is the main purpose of this step?"
+    },
+    {
+      "answer": 0,
+      "domain": "Pre-instruction",
+      "explain": "Sentence frames support learners to produce language they could not yet produce independently; the support is later removed.",
+      "id": "english-1-05",
+      "options": [
+        "Providing sentence frames such as 'This is my ___ . He/She is ___.'",
+        "Giving them a longer text to memorise",
+        "Asking only the strongest pupils to speak",
+        "Removing the speaking task"
+      ],
+      "q": "Pupils must talk about their families, but many cannot yet build sentences alone. Which planned support is a scaffold?"
+    },
+    {
+      "answer": 3,
+      "domain": "Pre-instruction",
+      "explain": "Differentiation keeps one outcome while varying support and challenge according to learners' readiness.",
+      "id": "english-1-06",
+      "options": [
+        "Lowering the outcome for the whole class",
+        "Summative assessment",
+        "Error correction",
+        "Differentiation with a common outcome and tiered support"
+      ],
+      "q": "All pupils share the outcome 'name five colours', but some need picture support while others can write sentences with the colours. This plan is an example of:"
+    },
+    {
+      "answer": 1,
+      "domain": "Pre-instruction",
+      "explain": "Pre-teaching only blocking key words supports comprehension without overloading memory or removing the need to guess from context.",
+      "id": "english-1-07",
+      "options": [
+        "Words that do not appear in the story",
+        "Only the few key words pupils need to follow the story",
+        "Every single word in the story",
+        "No words at all, in all cases"
+      ],
+      "q": "Before a short story, which vocabulary should the teacher pre-teach?"
+    },
+    {
+      "answer": 0,
+      "domain": "Pre-instruction",
+      "explain": "Sorting pictures by initial sound builds sound-letter awareness, a foundation of phonics for young learners.",
+      "id": "english-1-08",
+      "options": [
+        "Sorting picture cards by their first sound, such as /b/ in ball and /s/ in sun",
+        "Memorising a list of irregular verbs",
+        "Translating sentences into Arabic",
+        "Copying the alphabet in order"
+      ],
+      "q": "Which planned activity best develops early phonics awareness of initial sounds?"
+    },
+    {
+      "answer": 1,
+      "domain": "Pre-instruction",
+      "explain": "Input that is mostly understood with a small amount of new language supports acquisition, often described as i+1.",
+      "id": "english-1-09",
+      "options": [
+        "Translation practice",
+        "Comprehensible input slightly above the learners' current level",
+        "Input far beyond the learners' level",
+        "A test of memorisation"
+      ],
+      "q": "A teacher chooses a listening text whose language is mostly familiar, with a few new words pupils can guess from pictures. This choice mainly provides:"
+    },
+    {
+      "answer": 1,
+      "domain": "Pre-instruction",
+      "explain": "A model and word bank scaffold early writing so young learners can compose their own sentences successfully.",
+      "id": "english-1-10",
+      "options": [
+        "Giving a spelling test on unrelated words",
+        "Showing a model sentence and a word bank they can use",
+        "Dictating the sentences for them to copy only",
+        "Asking them to write a full page immediately"
+      ],
+      "q": "Before pupils write two sentences about their school, which preparation is most helpful?"
+    },
+    {
+      "answer": 3,
+      "domain": "Pre-instruction",
+      "explain": "Alignment means the activity practises the exact behaviour named in the outcome: asking and answering questions orally in pairs.",
+      "id": "english-1-11",
+      "options": [
+        "Copying object names from the board",
+        "Silent reading of a word list",
+        "Listening to a song with no questions",
+        "A pair activity in which pupils ask 'What is this?' and answer about objects"
+      ],
+      "q": "The outcome is 'pupils will be able to ask and answer questions about classroom objects.' Which activity is aligned with this outcome?"
+    },
+    {
+      "answer": 2,
+      "domain": "Pre-instruction",
+      "explain": "In pairs, all pupils speak at the same time, greatly increasing each learner's speaking time compared with one-by-one whole-class answers.",
+      "id": "english-1-12",
+      "options": [
+        "It makes the lesson completely silent",
+        "It removes the need for a teacher",
+        "It gives every pupil far more speaking time",
+        "It guarantees error-free speech"
+      ],
+      "q": "Why is pair work usually planned instead of only whole-class questioning for speaking practice with young learners?"
+    },
+    {
+      "answer": 3,
+      "domain": "Instruction",
+      "explain": "In the present simple, third person singular (she) takes the verb with -s: goes.",
+      "id": "english-1-13",
+      "options": [
+        "She go to school every day.",
+        "She gone to school every day.",
+        "She going to school every day.",
+        "She goes to school every day."
+      ],
+      "q": "Choose the correct sentence."
+    },
+    {
+      "answer": 1,
+      "domain": "Instruction",
+      "explain": "Yesterday signals the past simple, and the past form of go is went.",
+      "id": "english-1-14",
+      "options": [
+        "go",
+        "went",
+        "going",
+        "goes"
+      ],
+      "q": "Yesterday, the pupils ___ to the park with their teacher."
+    },
+    {
+      "answer": 3,
+      "domain": "Instruction",
+      "explain": "Elephant begins with a vowel sound, so the indefinite article is an.",
+      "id": "english-1-15",
+      "options": [
+        "a",
+        "the some",
+        "any",
+        "an"
+      ],
+      "q": "I saw ___ elephant at the zoo."
+    },
+    {
+      "answer": 3,
+      "domain": "Instruction",
+      "explain": "We use at with clock times: at seven o'clock.",
+      "id": "english-1-16",
+      "options": [
+        "in",
+        "by the",
+        "on",
+        "at"
+      ],
+      "q": "Our English lesson starts ___ seven o'clock."
+    },
+    {
+      "answer": 2,
+      "domain": "Instruction",
+      "explain": "The fixed collocation is do your homework; the other combinations are not standard English collocations.",
+      "id": "english-1-17",
+      "options": [
+        "do a photo",
+        "make a shower",
+        "do your homework",
+        "make your homework"
+      ],
+      "q": "Which phrase is the correct collocation?"
+    },
+    {
+      "answer": 0,
+      "domain": "Instruction",
+      "explain": "Ship begins with /ʃ/; chip begins with /tʃ/, sip with /s/ and zip with /z/.",
+      "id": "english-1-18",
+      "options": [
+        "ship",
+        "sip",
+        "chip",
+        "zip"
+      ],
+      "q": "Which word begins with the sound /ʃ/?"
+    },
+    {
+      "answer": 2,
+      "domain": "Instruction",
+      "explain": "Adding the suffix -ness to happy (with y changing to i) forms the noun happiness; happily is an adverb and happier is comparative.",
+      "id": "english-1-19",
+      "options": [
+        "happier",
+        "unhappy",
+        "happiness",
+        "happily"
+      ],
+      "q": "Which word is the noun formed from the adjective 'happy'?"
+    },
+    {
+      "answer": 3,
+      "domain": "Instruction",
+      "explain": "The text states she looks under her desk if one pencil is missing.",
+      "id": "english-1-20",
+      "options": [
+        "She wants a new box.",
+        "She counts her books there.",
+        "Her teacher told her to clean it.",
+        "One of her pencils is missing."
+      ],
+      "q": "Read: 'Sara keeps her pencils in a blue box. Every morning she counts them before school. If one is missing, she looks under her desk.' Why does Sara look under her desk?"
+    },
+    {
+      "answer": 2,
+      "domain": "Instruction",
+      "explain": "Listening for gist first builds overall understanding; detail tasks come in later listenings.",
+      "id": "english-1-21",
+      "options": [
+        "Writing down every word",
+        "Translating the story sentence by sentence",
+        "The general idea of the story",
+        "Spelling all the new words"
+      ],
+      "q": "When young learners listen to a new short story for the first time, what should the first listening task focus on?"
+    },
+    {
+      "answer": 1,
+      "domain": "Instruction",
+      "explain": "An information gap creates a real reason to communicate because each learner needs information the partner holds.",
+      "id": "english-1-22",
+      "options": [
+        "Copy answers from the board",
+        "Hold different information and must talk to each other to complete a task",
+        "Repeat sentences after the teacher in chorus",
+        "Read the same text silently"
+      ],
+      "q": "In an information-gap speaking activity, pupils:"
+    },
+    {
+      "answer": 0,
+      "domain": "Instruction",
+      "explain": "Delayed correction protects fluency and confidence while still addressing errors after the activity.",
+      "id": "english-1-23",
+      "options": [
+        "Note the errors and give brief feedback after the activity",
+        "Ignore communication and test spelling instead",
+        "End the game immediately",
+        "Stop the pupil after every error to correct it"
+      ],
+      "q": "During a fluency speaking game, a pupil makes several grammar errors but communicates clearly. What is the best teacher response?"
+    },
+    {
+      "answer": 2,
+      "domain": "Instruction",
+      "explain": "Moving from examples to noticing the pattern is an inductive approach to grammar.",
+      "id": "english-1-24",
+      "options": [
+        "Only through a written test",
+        "Without any examples",
+        "Inductively, from examples to pattern",
+        "By translation only"
+      ],
+      "q": "A teacher writes several example sentences with 'can' on the board and guides pupils to notice how the pattern works before practising it. This is teaching grammar:"
+    },
+    {
+      "answer": 0,
+      "domain": "Instruction",
+      "explain": "Responding physically to spoken commands is the core of Total Physical Response, widely used with young learners.",
+      "id": "english-1-25",
+      "options": [
+        "Total Physical Response (TPR)",
+        "Silent reading",
+        "Dictation",
+        "The grammar-translation method"
+      ],
+      "q": "The teacher says 'Stand up, turn around, sit down' and pupils respond with actions without speaking. This technique is:"
+    },
+    {
+      "answer": 0,
+      "domain": "Instruction",
+      "explain": "Prediction from title and pictures activates prior knowledge and gives reading a purpose.",
+      "id": "english-1-26",
+      "options": [
+        "Predict content and activate prior knowledge",
+        "Translate the title into Arabic",
+        "Memorise the story word for word",
+        "Avoid reading the story"
+      ],
+      "q": "Before reading a story, the teacher shows the title and picture and asks pupils what they think will happen. This mainly helps pupils to:"
+    },
+    {
+      "answer": 2,
+      "domain": "Post-instruction",
+      "explain": "Quick checks whose results shape the next lesson are formative assessment.",
+      "id": "english-1-27",
+      "options": [
+        "A placement test for a new school",
+        "A final high-stakes examination",
+        "Formative assessment to guide next teaching steps",
+        "An assessment with no teaching purpose"
+      ],
+      "q": "At the end of a lesson, pupils each show a picture card for the word the teacher says, and the teacher records who needs more practice. This is:"
+    },
+    {
+      "answer": 1,
+      "domain": "Post-instruction",
+      "explain": "Validity requires the assessment to measure the stated outcome directly, so an oral outcome needs oral performance.",
+      "id": "english-1-28",
+      "options": [
+        "A written spelling test of names",
+        "Each pupil orally introduces himself or herself to a partner",
+        "A multiple-choice grammar test only",
+        "Copying an introduction from the board"
+      ],
+      "q": "The outcome is 'pupils will be able to introduce themselves orally.' Which assessment is most valid?"
+    },
+    {
+      "answer": 0,
+      "domain": "Post-instruction",
+      "explain": "Scoring separate criteria independently is the defining feature of an analytic rubric.",
+      "id": "english-1-29",
+      "options": [
+        "An analytic rubric",
+        "A single holistic mark with no criteria",
+        "A diagnostic interview",
+        "A norm-referenced ranking"
+      ],
+      "q": "A speaking rubric gives separate scores for pronunciation, fluency and vocabulary. This rubric is:"
+    },
+    {
+      "answer": 1,
+      "domain": "Post-instruction",
+      "explain": "Specific feedback that names a strength and one achievable next step helps the learner improve.",
+      "id": "english-1-30",
+      "options": [
+        "A mark of 7 out of 10 with no comment",
+        "'Your sentences are clear. Now add one describing word, for example: a big school.'",
+        "'Bad writing' written at the top",
+        "Correcting every word in red with no explanation"
+      ],
+      "q": "Which feedback on a pupil's short writing is most useful for improvement?"
+    }
+  ],
+  "slug": "english-1",
+  "source": {
+    "note": "Official weights from the ETEC handbook (1441H/2020): English Language (1) is for elementary school teachers of young learners, with 8 standards in 3 areas — Pre-instruction 40%, Instruction 48%, Post-instruction 12%. Questions here are original practice items, not official test questions.",
+    "title": "Test Taker Handbook: Professional Licensing Test for English Language (1) Teachers — Education & Training Evaluation Commission (ETEC)",
+    "url": "https://media.etec.gov.sa/media/ndghaowx/دليل-اللغة-الانجليزية-١.pdf",
+    "weightsOfficial": true
+  }
+}
